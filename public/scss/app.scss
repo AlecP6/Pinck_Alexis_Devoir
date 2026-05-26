@@ -1,0 +1,105 @@
+// ============================================================
+// Styles principaux — Touche pas au klaxon
+// ============================================================
+// Ce fichier utilise les variables Bootstrap pour permettre
+// une personnalisation facile de la palette de couleurs pour
+// les futurs projets thématiques du Comité d'entreprise.
+// ============================================================
+
+// --- Palette de couleurs imposée ---
+// Couleur principale : noir/anthracite (#1a1a2e)
+// Couleur secondaire : gris (#6c757d)
+// Fond : blanc cassé (#f8f9fa)
+
+// Surcharge des variables Bootstrap AVANT l'import Bootstrap
+$primary:       #1a1a2e;
+$secondary:     #6c757d;
+$dark:          #1a1a2e;
+$body-bg:       #f8f9fa;
+$navbar-bg:     $primary;
+$border-radius: 0.5rem;
+
+// Police
+$font-family-sans-serif: 'Segoe UI', system-ui, -apple-system, sans-serif;
+
+// Import de Bootstrap (via npm ou CDN en fallback)
+// Pour utiliser ce fichier, installer Bootstrap :
+//   npm install bootstrap
+// puis compiler avec sass :
+//   sass public/scss/app.scss public/css/app.css
+
+// @import "../../node_modules/bootstrap/scss/bootstrap";
+// Si Bootstrap est installé via npm, décommentez la ligne ci-dessus
+// et commentez la version CDN dans le layout.
+
+// ---- Styles personnalisés ----
+
+// Navbar
+.navbar {
+    background-color: $primary;
+    border-bottom: 2px solid darken($primary, 5%);
+    padding: 0.75rem 0;
+
+    .navbar-brand {
+        color: #fff;
+        font-size: 1.1rem;
+        letter-spacing: 0.02em;
+
+        &:hover {
+            color: rgba(255, 255, 255, 0.85);
+        }
+    }
+
+    .btn-dark {
+        background-color: #fff;
+        color: $primary;
+        border-color: #fff;
+
+        &:hover {
+            background-color: rgba(255, 255, 255, 0.85);
+        }
+    }
+
+    .btn-secondary {
+        background-color: $secondary;
+        border-color: $secondary;
+        color: #fff;
+    }
+
+    .text-body-secondary {
+        color: rgba(255, 255, 255, 0.75) !important;
+    }
+}
+
+// Footer
+footer {
+    background-color: $primary;
+    color: rgba(255, 255, 255, 0.6);
+    font-size: 0.875rem;
+
+    .text-body-secondary {
+        color: rgba(255, 255, 255, 0.6) !important;
+    }
+}
+
+// Tables
+.table-dark {
+    --bs-table-bg: #{$primary};
+}
+
+// Boutons outline secondaire (icônes)
+.btn-outline-secondary {
+    border-color: #dee2e6;
+    color: $secondary;
+
+    &:hover {
+        background-color: #e9ecef;
+        color: $primary;
+        border-color: #adb5bd;
+    }
+}
+
+// Cards du dashboard
+.card {
+    border: 1px solid #dee2e6;
+}

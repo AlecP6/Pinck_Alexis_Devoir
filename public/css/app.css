@@ -1,0 +1,92 @@
+/*
+ * app.css — Touche pas au klaxon
+ * Compilé depuis public/scss/app.scss
+ * Bootstrap est chargé via CDN dans le layout.
+ */
+
+/* --- Import Bootstrap CDN est dans le layout HTML --- */
+
+/* ---- Palette ---- */
+:root {
+  --color-primary:   #1a1a2e;
+  --color-secondary: #6c757d;
+  --color-bg:        #f8f9fa;
+}
+
+/* ---- Navbar ---- */
+.navbar {
+  background-color: var(--color-primary);
+  border-bottom: 2px solid #11111e;
+  padding: 0.75rem 0;
+}
+
+.navbar .navbar-brand {
+  color: #fff;
+  font-size: 1.1rem;
+  letter-spacing: 0.02em;
+  text-decoration: none;
+}
+
+.navbar .navbar-brand:hover {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.navbar .btn-dark {
+  background-color: #fff;
+  color: var(--color-primary);
+  border-color: #fff;
+}
+
+.navbar .btn-dark:hover {
+  background-color: rgba(255, 255, 255, 0.85);
+  color: var(--color-primary);
+}
+
+.navbar .btn-secondary {
+  background-color: var(--color-secondary);
+  border-color: var(--color-secondary);
+  color: #fff;
+}
+
+.navbar .text-body-secondary {
+  color: rgba(255, 255, 255, 0.75) !important;
+}
+
+/* ---- Footer ---- */
+footer {
+  background-color: var(--color-primary);
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 0.875rem;
+}
+
+footer .text-body-secondary {
+  color: rgba(255, 255, 255, 0.6) !important;
+}
+
+/* ---- Table header ---- */
+.table-dark {
+  --bs-table-bg: var(--color-primary);
+}
+
+/* ---- Boutons outline icônes ---- */
+.btn-outline-secondary {
+  border-color: #dee2e6;
+  color: var(--color-secondary);
+}
+
+.btn-outline-secondary:hover {
+  background-color: #e9ecef;
+  color: var(--color-primary);
+  border-color: #adb5bd;
+}
+
+/* ---- Body ---- */
+body {
+  background-color: var(--color-bg);
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+}
+
+/* ---- Cards dashboard ---- */
+.card {
+  border: 1px solid #dee2e6;
+}
